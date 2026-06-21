@@ -1,0 +1,80 @@
+.cards_container{
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 20px 0 20px 0;
+}
+
+.home_container {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: auto;
+    width: auto;
+}
+
+.opacity{
+    height: auto;
+    width: auto;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.today_container_all {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    background: rgba(255, 255, 255, 0.57);
+    border: 1px solid white;
+    margin: 20px 0 20px 0;
+    padding: 15px 0 15px 0 ; 
+    width: 80vw;
+    margin-left: 10vw;
+}
+
+.loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    width: 60vw;
+    margin: 7vh 0 3vh 20vw;
+    border-radius: 20px;
+    background-image: url('../loading.gif');
+    background-size: cover;
+    background-repeat: none;
+    background-position: center center;
+}
+
+.retry_city {
+    height: 50vh;
+    padding-bottom: 45vh;
+    margin-top: 5vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    color: white;
+    font-size: 3.4rem;
+}
+
+.retry_city p{
+    margin: 0 30px 0 30px;
+}
+
+
+
+@media (max-width: 800px) {
+
+    .today_container_all {
+        width: 96vw;
+        margin-left: 2vw;
+        margin-right: 2vw;
+    }
+
+}

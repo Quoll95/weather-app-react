@@ -1,0 +1,28 @@
+.today_container {
+    height: 60vh;
+    width: 80%;   
+    font-size: large;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 30px;
+}
+
+.today_container p{
+    margin: 2;
+}
+
+#today_wicon {
+    width: 100px;
+}
+
+.today_temp {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.today_label {
+    font-size: 2rem;
+    margin: 0;
+}

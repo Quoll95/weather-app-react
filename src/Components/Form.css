@@ -1,0 +1,68 @@
+.form_container{
+    padding: 15px 0 0px 0;
+}
+
+
+.form input[type='text'] {
+    height: 30px;
+    width: 400px;
+    text-align: center;
+    padding: 0;
+    margin: 10px;
+    font-size: medium;
+    border: 0px;
+    border-bottom: 1px solid grey;
+    border-radius: 10px;
+}
+
+.form input[type='text']:focus {
+    text-emphasis: none;
+    outline: none;
+}
+
+.form button[type='submit'] {
+    height: 30px;
+    width: 130px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: rgb(172, 244, 30);
+    font-size: medium;
+    padding: 3px;
+    text-align: center;
+}
+
+.form button[type='submit']:focus {
+    text-emphasis: none;
+    outline: none;
+}
+
+.geoloc{
+    height: 28px;
+    width: 50px;
+    margin: 8px;
+    padding: 3px;
+    border-radius: 10px;
+}
+
+.geo-img {
+    height: 18px;
+    width: 18px;
+}
+
+
+@media (max-width: 800px) {
+    
+    .form input[type='text']{
+        width: 60vw;
+        margin: 0px;
+    }
+
+    .geoloc{
+        width: 10vw;
+    }
+
+    .form button[type='submit'] {
+        width: 20vw;
+    }
+
+}
